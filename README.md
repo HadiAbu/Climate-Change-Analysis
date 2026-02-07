@@ -30,11 +30,10 @@ Notebook must run on **Kaggle Notebooks** using only common Python libs (Pandas/
 2. Must run in Kaggle with:
 
    * `pandas`, `numpy`, `scikit-learn`, `matplotlib`
-   * Optional: `plotly`
-   * Optional: `ipywidgets` (but implement fallback if unavailable)
+   
 3. Data source:
 
-   * Prefer reading from Kaggle input: `../input/<dataset-name>/...`
+   * Prefer reading from Kaggle input: `../input/berkeleyearth/climate-change-earth-surface-temperature-data`
    * If multiple files exist, auto-detect and pick the most relevant CSV.
 4. Code style:
 
