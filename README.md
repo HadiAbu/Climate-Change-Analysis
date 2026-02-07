@@ -2,6 +2,13 @@
 
 # Codex Build Spec: Kaggle Climate Trend Explorer (Region Over Time)
 
+<img width="1045" height="399" alt="image" src="https://github.com/user-attachments/assets/76987e1e-7b6b-4f6e-a467-bfcac333fe5c" />
+
+<img width="1014" height="286" alt="image" src="https://github.com/user-attachments/assets/21ba2453-0997-4105-bafb-df65c129cc12" />
+
+<img width="1035" height="393" alt="image" src="https://github.com/user-attachments/assets/3fc06c40-0e30-4669-8302-ca750a232909" />
+
+
 ## Goal
 
 Build a Kaggle notebook that provides an **interactive analytics UI** for climate/environment time series, focused on:
